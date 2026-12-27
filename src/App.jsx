@@ -439,6 +439,70 @@ const DEFAULT_PORTFOLIO = [
     challenge: 'Delivering tactile material fidelity purely in 3D.',
     solution: 'Procedural brushed-metal shaders and dramatic rim-lit camera sweeps.',
     tags: ['3D Product Design', 'Product Animation']
+  },
+  {
+    id: 'food-poster-1', slug: 'food-poster-collection-1', title: 'FOOD POSTER COLLECTION 1', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: true, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-01.jpg', gallery: ['/projects/food-design/food-poster-01.jpg', '/projects/food-design/food-poster-02.jpg', '/projects/food-design/food-poster-03.jpg', '/projects/food-design/food-poster-04.jpg', '/projects/food-design/food-poster-05.jpg', '/projects/food-design/food-poster-06.jpg', '/projects/food-design/food-poster-07.jpg', '/projects/food-design/food-poster-08.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-2', slug: 'food-poster-collection-2', title: 'FOOD POSTER COLLECTION 2', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-09.jpg', gallery: ['/projects/food-design/food-poster-09.jpg', '/projects/food-design/food-poster-10.jpg', '/projects/food-design/food-poster-11.jpg', '/projects/food-design/food-poster-12.jpg', '/projects/food-design/food-poster-13.jpg', '/projects/food-design/food-poster-14.jpg', '/projects/food-design/food-poster-15.jpg', '/projects/food-design/food-poster-16.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-3', slug: 'food-poster-collection-3', title: 'FOOD POSTER COLLECTION 3', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-17.jpg', gallery: ['/projects/food-design/food-poster-17.jpg', '/projects/food-design/food-poster-18.jpg', '/projects/food-design/food-poster-19.jpg', '/projects/food-design/food-poster-20.jpg', '/projects/food-design/food-poster-21.jpg', '/projects/food-design/food-poster-22.jpg', '/projects/food-design/food-poster-23.jpg', '/projects/food-design/food-poster-24.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-4', slug: 'food-poster-collection-4', title: 'FOOD POSTER COLLECTION 4', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-25.jpg', gallery: ['/projects/food-design/food-poster-25.jpg', '/projects/food-design/food-poster-26.jpg', '/projects/food-design/food-poster-27.jpg', '/projects/food-design/food-poster-28.jpg', '/projects/food-design/food-poster-29.jpg', '/projects/food-design/food-poster-30.jpg', '/projects/food-design/food-poster-31.jpg', '/projects/food-design/food-poster-32.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-5', slug: 'food-poster-collection-5', title: 'FOOD POSTER COLLECTION 5', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-33.jpg', gallery: ['/projects/food-design/food-poster-33.jpg', '/projects/food-design/food-poster-34.jpg', '/projects/food-design/food-poster-35.jpg', '/projects/food-design/food-poster-36.jpg', '/projects/food-design/food-poster-37.jpg', '/projects/food-design/food-poster-38.jpg', '/projects/food-design/food-poster-39.jpg', '/projects/food-design/food-poster-40.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-6', slug: 'food-poster-collection-6', title: 'FOOD POSTER COLLECTION 6', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-41.jpg', gallery: ['/projects/food-design/food-poster-41.jpg', '/projects/food-design/food-poster-42.jpg', '/projects/food-design/food-poster-43.jpg', '/projects/food-design/food-poster-44.jpg', '/projects/food-design/food-poster-45.jpg', '/projects/food-design/food-poster-46.jpg', '/projects/food-design/food-poster-47.jpg', '/projects/food-design/food-poster-48.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-7', slug: 'food-poster-collection-7', title: 'FOOD POSTER COLLECTION 7', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-49.jpg', gallery: ['/projects/food-design/food-poster-49.jpg', '/projects/food-design/food-poster-50.jpg', '/projects/food-design/food-poster-51.jpg', '/projects/food-design/food-poster-52.jpg', '/projects/food-design/food-poster-53.jpg', '/projects/food-design/food-poster-54.jpg', '/projects/food-design/food-poster-55.jpg', '/projects/food-design/food-poster-56.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
+  },
+  {
+    id: 'food-poster-8', slug: 'food-poster-collection-8', title: 'FOOD POSTER COLLECTION 8', subtitle: 'Restaurant Social Media & Food Poster Design',
+    discipline: 'Social Media Design', category: 'Food Poster', subcategory: 'Social Media Campaign',
+    year: '2026', client: 'Restaurant Client Work', featured: false, published: true, isCaseStudy: false, isMotion3D: false, isCreativeLab: false,
+    coverImage: '/projects/food-design/food-poster-57.jpg', gallery: ['/projects/food-design/food-poster-57.jpg', '/projects/food-design/food-poster-58.jpg', '/projects/food-design/food-poster-59.jpg', '/projects/food-design/food-poster-60.jpg', '/projects/food-design/food-poster-61.jpg', '/projects/food-design/food-poster-62.jpg', '/projects/food-design/food-poster-63.jpg', '/projects/food-design/food-poster-64.jpg'],
+    description: 'Food and restaurant poster designs created for social media promotion.',
+    background: '', challenge: '', solution: '', tags: ['Food Poster', 'Social Media Design', 'Restaurant Design']
   }
 ];
 
@@ -446,7 +510,18 @@ const DEFAULT_VIDEOS = [
   { id: 'vid-1', slug: 'studio-showreel-2026', title: 'Arafat Hussain — 2026 Creative Showreel', category: 'Brand Videos', duration: '01:24', tools: 'After Effects, Premiere Pro, Blender', featured: true, published: true, thumbnail: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1400&q=85', videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4', sourceType: 'youtube', description: 'A high-energy montage of brand identities, kinetic typography, commercial edits, and 3D motion experiments.', year: '2026' },
   { id: 'vid-2', slug: 'youtube-documentary-edit', title: 'High-Retention YouTube Documentary', category: 'YouTube Video Editing', duration: '12:40', tools: 'Premiere Pro, After Effects', featured: true, published: true, thumbnail: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85', videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4', sourceType: 'youtube', description: 'Narrative documentary edit with custom map animations, kinetic callouts, and cinematic sound design.', year: '2025' },
   { id: 'vid-3', slug: 'instagram-reels-pack', title: 'Viral Instagram Reels & Shorts Suite', category: 'Instagram Reels', duration: '00:34', tools: 'Premiere Pro, After Effects', featured: true, published: true, thumbnail: 'https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1200&q=85', videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4', sourceType: 'youtube', description: 'Fast-paced vertical video editing with dynamic captions, match-cuts, and crisp SFX.', year: '2025' },
-  { id: 'vid-4', slug: 'commercial-product-ad', title: 'Commercial Product Launch Film', category: 'Commercial Ads', duration: '00:45', tools: 'After Effects, Blender, Premiere Pro', featured: true, published: true, thumbnail: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=85', videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4', sourceType: 'youtube', description: 'High-impact commercial spot combining 3D product reveals and kinetic typography.', year: '2025' }
+  { id: 'vid-4', slug: 'commercial-product-ad', title: 'Commercial Product Launch Film', category: 'Commercial Ads', duration: '00:45', tools: 'After Effects, Blender, Premiere Pro', featured: true, published: true, thumbnail: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=85', videoUrl: 'https://www.youtube.com/embed/ScMzIvxBSi4', sourceType: 'youtube', description: 'High-impact commercial spot combining 3D product reveals and kinetic typography.', year: '2025' },
+  { id: 'food-vid-1', slug: 'food-video-1', title: 'Food Product Video 1', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: true, published: true, thumbnail: '/projects/food-design/food-poster-01.jpg', videoUrl: '/projects/food-video/food-video-01.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-2', slug: 'food-video-2', title: 'Food Product Video 2', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-02.jpg', videoUrl: '/projects/food-video/food-video-02.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-3', slug: 'food-video-3', title: 'Food Product Video 3', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-03.jpg', videoUrl: '/projects/food-video/food-video-03.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-4', slug: 'food-video-4', title: 'Food Product Video 4', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-04.jpg', videoUrl: '/projects/food-video/food-video-04.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-5', slug: 'food-video-5', title: 'Food Product Video 5', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-05.jpg', videoUrl: '/projects/food-video/food-video-05.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-6', slug: 'food-video-6', title: 'Food Product Video 6', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-06.jpg', videoUrl: '/projects/food-video/food-video-06.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-7', slug: 'food-video-7', title: 'Food Product Video 7', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-07.jpg', videoUrl: '/projects/food-video/food-video-07.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-8', slug: 'food-video-8', title: 'Food Product Video 8', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-08.jpg', videoUrl: '/projects/food-video/food-video-08.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-9', slug: 'food-video-9', title: 'Food Product Video 9', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-09.jpg', videoUrl: '/projects/food-video/food-video-09.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-10', slug: 'food-video-10', title: 'Food Product Video 10', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-10.jpg', videoUrl: '/projects/food-video/food-video-10.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' },
+  { id: 'food-vid-11', slug: 'food-video-11', title: 'Food Product Video 11', category: 'Commercial Ads', duration: '00:08', tools: 'Video Editing', featured: false, published: true, thumbnail: '/projects/food-design/food-poster-11.jpg', videoUrl: '/projects/food-video/food-video-11.mp4', sourceType: 'mp4', description: 'Short food/product promotional video.', year: '2026' }
 ];
 
 // 20 INTERNATIONAL CLIENT REVIEWS (LIVE ON HOMEPAGE, /reviews, AND CMS)
